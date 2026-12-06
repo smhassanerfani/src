@@ -1,5 +1,7 @@
 \documentclass[11pt]{article}
+
 \usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
 \usepackage[numbers, square]{natbib} % authoryear, numbers, round, square
 \usepackage{amsmath,amssymb}
 \usepackage{geometry}
@@ -30,7 +32,7 @@
 
 \affil[1]{Department of Civil Engineering, The City College of New York, New York, NY, USA}
 \affil[2]{Department of Civil Engineering, University of South Carolina, Columbia, SC, USA}
-\affil[3]{Scripps Institution of Oceanography, UC San Diego, La Jolla, CA, USA}
+\affil[3]{Center for Western Weather and Water Extremes (CW3E), Scripps Institution of Oceanography, University of California San Diego, La Jolla, CA, USA}
 
 \date{}
 
@@ -253,6 +255,16 @@ The framework's implications extend beyond the rating curve itself. Propagating 
 Although the proposed framework requires no prior information about the hydraulic characteristics of a site, which is an advantage, it fits statistical models for both the marginals and the dependence structure. It therefore carries more degrees of freedom than a deterministic power law and needs a larger number of reliable observations to be well constrained.
 % As a data-driven method, it also cannot yet be applied to ungauged reaches.
 Future work could broaden the framework's reach. Regionalizing copula parameters using catchment and channel attributes such as drainage area, slope, and stream order would extend the approach to ungauged sites. The probabilistic estimates could also be integrated into NWM-based inundation mapping as uncertainty-aware complements to synthetic rating curves, or used to generate synthetic stage--discharge pairs where observations are sparse. The resulting distributions could further serve as an observation-error model for calibrating rainfall-runoff models directly in stage space, reducing the parameter bias introduced by ignoring rating-curve uncertainty~\citep{sikorska2017}. More broadly, acknowledging the stochastic nature of the stage-discharge relationship supports more realistic and risk-aware decisions in streamflow forecasting, infrastructure design, sediment and water-quality modeling, and water-resources planning.
+
+% \section{Acknowledgments}
+% This work was supported by the NASA Earth Science Technology Office (ESTO) Advanced Information Systems Technology (AIST) program (NASA-AIST: Gavin A. Schmidt AIST-QRS-23-0005).
+
+\section{Conflict of Interest}
+The authors declare no conflicts of interest relevant to this study.
+
+\section{Data and Software Availability Statement}
+The source code used in this study is publicly available on the GitHub repository at \url{https://github.com/Niloufar-soheili/copula-hydrology-analysis}.
+
 
 \newpage
 \bibliographystyle{unsrt}
